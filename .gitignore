@@ -1,0 +1,17 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+.idea/
+*.iml
+captures/
+.DS_Store
+
+# Signing keys and secrets never go in the repo
+*.jks
+*.keystore
+.env
+
+# Personal Claude Code settings
+.claude/settings.local.json
+CLAUDE.local.md
