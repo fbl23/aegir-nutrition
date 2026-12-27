@@ -17,3 +17,4 @@ dependencyResolutionManagement {
 rootProject.name = "aegir-nutrition"
 
 include(":app")
+include(":core:domain")

@@ -22,4 +22,4 @@ jobs:
       - name: Make the Gradle wrapper executable
         run: chmod +x gradlew
       - name: Build, test and lint
-        run: ./gradlew assembleDebug testDebugUnitTest lintDebug
+        run: ./gradlew assembleDebug test lintDebug

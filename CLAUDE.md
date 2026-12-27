@@ -68,13 +68,14 @@ Hilt, Ktor and Apache-2.0 are current defaults and can still change.
 
 ## Commands
 
-- Build, test and lint: `./gradlew assembleDebug testDebugUnitTest lintDebug` (`.\gradlew.bat` in PowerShell)
+- Build, test and lint: `./gradlew assembleDebug test lintDebug` (`.\gradlew.bat` in PowerShell)
+- Domain tests only: `./gradlew :core:domain:test`
 - Versions live in `gradle/libs.versions.toml`.
 - Development runs on a Pixel 9 emulator.
 
 ## Current status
 
-Phase 0. Only the `app` module exists, with one placeholder screen. Hilt, Room, Ktor and Navigation are not added yet.
+Phase 1. `app` has one placeholder screen. `core:domain` is set up with JUnit 4 and kotlin-test, and nothing depends on it yet. Hilt, Room, Ktor and Navigation are not added yet.
 `android:allowBackup` is off until backup is decided.
 
-Next: `core:domain` with a hand-written, tested `Macros` class.
+Next: I write the `Macros` class and its tests in `dev.aegir.domain`.
